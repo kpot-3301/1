@@ -1,18 +1,17 @@
 #profile-title:📡КРОТовые ТОННЕЛИ📡
 #subscription-userinfo:upload=0; download=0; total=0; expire=0
 #profile-update-interval:1
-#announce:ТОННЕЛЕЙ: 111 | 📅 30-12-2026 20:58
-vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#🇫🇮 Finland — #1
-vless://e328d380-cfa4-4396-bde8-bba370a64bfb@79.174.92.10:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI&security=reality&sid=4640a2f00a8b7e02&sni=data-1.1984vpn.ru&spx=%2F&type=raw#🇫🇮 Finland — #2
+#announce:ТОННЕЛЕЙ: 110 | 📅 31-12-2026 02:59
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?encryption=none&fp=android&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws#🇪🇪 Esonia — #1
+vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#🇫🇮 Finland — #2
 vless://e680b3db-0157-46b3-a85e-de7a8c58f781@82.202.177.155:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-01.maxcdn.lc&type=grpc#🇫🇷 France — #3
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 he Neherlands — #4
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 he Neherlands — #5
 vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#🇺🇸 Unied Saes — #10
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇺🇸 Unied Saes — #14
 vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#🇺🇸 Unied Saes — #15
-vless://b861eb48-3d30-45d9-8466-25b1ae5cafc8@176.12.64.26:443?encryption=none&security=tls&sni=d.acc-msk-02.antiope.link&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fv2%2Flive&host=d.acc-msk-02.antiope.link&mode=stream-one&fp=safari#🇳🇱 he Neherlands | 🌐 [*CIDR]
-vless://06285b43-b428-4512-9e49-715154406d4a@anycast-download.msemse.ru:9443?flow=xtls-rprx-vision&security=reality&sni=anycast-download.msemse.ru&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3&fp=android#🌐 Anycas-IP | 🇫🇷 🇵🇱 | [*CIDR]
-vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#🌐 Anycas-IP | 🇫🇷 🇵🇱 | [*CIDR] VK
+vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=android#🇩🇪 Germany | [*CIDR]
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#🇵🇱 Poland | [*CIDR] VK
 vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#🌐 Anycas-IP | 🇩🇪 🇹🇷 [*CIDR] VK
 vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@saas.sin.fan:443?path=/fdip=sstp://vpn:vpn@vpn748359672.opengw.net:1458?ed=2560&security=tls&alpn=h3,h2&encryption=none&host=snip.edgeoneai.cc.cd&fp=chrome&type=ws&allowInsecure=0&sni=snip.edgeoneai.cc.cd#.21 - 1 🇷🇺
 vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@bg5.univesalsrv.com:443?mode=gun&security=reality&encryption=none&pbk=RDWvDEygSk1eyAQhIK95H9EteFbrS2d9JEjBrco54Bw&fp=firefox&type=grpc&serviceName=gw.v2.RelayService&sni=bg5.univesalsrv.com&sid=1a3102bb8e51399e#.21 - 2 🇧🇬
