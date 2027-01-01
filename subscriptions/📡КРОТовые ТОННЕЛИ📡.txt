@@ -1,28 +1,28 @@
 #profile-title:📡КРОТовые ТОННЕЛИ📡
 #subscription-userinfo:upload=0; download=0; total=0; expire=0
 #profile-update-interval:1
-#announce:ТОННЕЛЕЙ: 126 | 📅 01-01-2027 05:14
+#announce:ТОННЕЛЕЙ: 123 | 📅 01-01-2027 13:01
 vless://6be6333c-476d-4eca-bc1b-50f17d80b7c6@178.248.232.105:55443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo&security=reality&sid=228c1a2e913d1f05&sni=rutube.ru&spx=%2F&type=raw#🇩🇪 Germany — #1
-vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#🇫🇮 Finland — #3
-vless://e328d380-cfa4-4396-bde8-bba370a64bfb@79.174.92.10:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI&security=reality&sid=4640a2f00a8b7e02&sni=data-1.1984vpn.ru&spx=%2F&type=raw#🇫🇮 Finland — #4
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 he Neherlands — #5
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 he Neherlands — #6
-vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#🇺🇸 Unied Saes — #11
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇺🇸 Unied Saes — #15
-vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#🇺🇸 Unied Saes — #16
-vless://cfdece4b-8f92-07d1-a9ff-ccc48dc92125@37.233.80.178:3443?security=reality&encryption=none&pbk=iiNPbxZSCUtCTb_E4MAESgZKO5JXBdauXX8xKzF9KkA&headerType=&type=tcp&flow=xtls-rprx-vision&sni=nic.ee&allowInsecure=0&fp=chrome#🇪🇪 Esonia | 🌐 [*CIDR]
-vless://cfdece4b-8f92-42ef-a9ff-ccc48dc92125@5.101.51.142:446?flow=xtls-rprx-vision&security=reality&sni=fi.noctuservice.work&pbk=NQ__VnmQm-_2ax7umAngaDDV1ibVg6fY2c5GIVQKxnE&fp=chrome#🇫🇮 Finland [*CIDR]
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@31.129.104.59:443?flow=xtls-rprx-vision&security=reality&sni=create.xmove-play.top&pbk=0phLeyqBMIpK2Z9I4DaU-twxiDy5mb3EOYz9jK46XSo&sid=ef067d94ef1a104b&fp=edge#🇵🇱 Poland | 🌐 [*CIDR]
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@create.xmove-play.top:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=create.xmove-play.top&pbk=0phLeyqBMIpK2Z9I4DaU-twxiDy5mb3EOYz9jK46XSo&sid=ef067d94ef1a104b&fp=qq#🇵🇱 Poland | 🌐 [*CIDR]
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=firefox#🇸🇪 Sweden | [*CIDR] VK
+vless://2c7a965b-87a4-448f-af92-170ce3fcbd4c@188.225.62.37:443?alpn=h2&authority=xcterm.com&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.se&sni=xcterm.com&type=grpc#🇪🇪 Esonia — #2
+vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#🇬🇧 Unied Kingdom — #3
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 he Neherlands — #4
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 he Neherlands — #5
+vless://aad8f18e-9ec8-42a7-8b9b-738b22ac9e18@81.163.22.118:443?encryption=none&fp=edge&mode=gun&pbk=r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So&security=reality&sid=cce3fa8e19a5df&sni=get.videostreamer.ru&spx=%2F&type=grpc#🇳🇱 he Neherlands — #10
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#🇺🇸 Unied Saes — #12
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇺🇸 Unied Saes — #16
+vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#🇺🇸 Unied Saes — #17
+vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=chrome#🇫🇮 Finland [*CIDR] VK
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mdstm.com&fp=chrome#🇸🇪 Sweden | [*CIDR] VK
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=chrome#🇸🇪 Sweden [*CIDR] VK
-vless://cfdece4b-8f92-42ef-a9ff-ccc48dc92125@212.233.97.7:4443?flow=xtls-rprx-vision&security=reality&sni=rozetked.me&pbk=KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc&fp=chrome#🇳🇱 he Neherlands | [*CIDR] VK
-vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?encryption=none&type=ws&security=tls&sni=ro.node.aleque-cdn.net&alpn=http%2F1.1&path=%2Fentry%2Faleque%2Fro&fp=chrome#🇺🇸 Unied Saes [*CIDR]
-vless://cfdece4b-8f92-0bb8-a9ff-ccc48dc92125@89.208.223.168:3443?security=reality&encryption=none&pbk=IsDi4aJ4kZQYpT7DxBGP1gluEyaFgPUz-6uGqLOZowc&type=tcp&flow=xtls-rprx-vision&sni=admin.o3t.ru&allowInsecure=0&fp=chrome#🌐 Anycas-IP | 🇪🇸 🇵🇱 | [*CIDR] VK
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@home.xatabvpn.cc:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=home.xatabvpn.cc&pbk=KtTviy_82YwBAHUy7k_F5FIMDMPHPgigzV2edmij5gs&sid=8f57f13f11c8adc8&fp=chrome#🌐 Anycas-IP | 🇫🇮 🇸🇬 | [*CIDR]
-vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=firefox#🌐 Anycas-IP | 🇫🇷 🇵🇱 | [*CIDR] VK
-vless://cfdece4b-8f92-0001-a9ff-ccc48dc92125@212.233.97.7:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=yandex.ru&pbk=ec5Zq67teeY4NPKGVW6ZKt-pllGJEQFRAvTmuz1ZhnU&fp=android#🌐 Anycas-IP | 🇮🇪 🇵🇱 | [*CIDR] VK
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=edge#🇳🇱 he Neherlands [*CIDR]
+vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?security=tls&sni=2e6cdffc.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge#🇳🇱 he Neherlands | 🌐 [*CIDR] Beeline
+vless://b4cdf0ca-e01d-4ab5-9ec9-27d9402be256@static.cloud.api.nexusme.cc:443?encryption=none&type=ws&security=tls&sni=static.cloud.api.nexusme.cc&alpn=http%2F1.1&path=%2Fws%2Fnotify%2F817522358&host=static.cloud.api.nexusme.cc&fp=android#🇺🇸 Unied Saes [*CIDR]
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?encryption=none&type=ws&security=tls&sni=ro.node.aleque-cdn.net&alpn=http%2F1.1&path=%2Fentry%2Faleque%2Fro&fp=android#🇺🇸 Unied Saes [*CIDR]
+vless://a9a7e62d-b5b3-403b-a456-b9003248f1bf@ru-royale-2.eurocast.work:443?encryption=none&type=tcp&security=tls&sni=de201-tls.eurocast.work&alpn=http%2F1.1&fp=chrome#🌐 Anycas-IP | 🇩🇪 🇳🇱 | [*CIDR]
+vless://a9a7e62d-b5b3-403b-a456-b9003248f1bf@ru-royale-3.eurocast.work:443?encryption=none&type=tcp&security=tls&sni=de201-tls.eurocast.work&alpn=http%2F1.1&fp=android#🌐 Anycas-IP | 🇩🇪 🇳🇱 | [*CIDR]
+vless://a9a7e62d-b5b3-403b-a456-b9003248f1bf@185.251.90.73:443?security=tls&sni=de201-tls.eurocast.work&alpn=http%2F1.1&fp=android#🌐 Anycas-IP | 🇩🇪 🇳🇱 [*CIDR]
 vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#🌐 Anycas-IP | 🇩🇪 🇹🇷 [*CIDR] VK
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=chrome#🌐 Anycas-IP | 🇫🇷 🇵🇱 [*CIDR] VK
 vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=chrome#🌐 Anycas-IP | 🇫🇷 🇵🇱 [*CIDR] VK
 hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?sni=arena-pl.lalibobi.online#🇵🇱 Poland [*CIDR]
 hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?sni=arena-pl.lalibobi.online#🇵🇱 Poland [*CIDR]
@@ -125,6 +125,3 @@ hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443/?obfs=salamander&
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=nas.aizhzo.com#.21 - 316 🇭🇰
 vless://12345678-9012-3456-7890-123456789012@52.67.52.67:1488?encryption=none&type=tcp&path=%2Flive%2Fws2#⚠️Подписка не работает!
 vless://01234567-8901-2345-6789-012345678901@кибернасрал-иди-нахер.рф:1488?encryption=none&type=tcp&path=/#Новые подписки в @RKP_channel
-vless://34940132-308c-0122-8542-8d19e663ab9f@213.171.28.64:8443?security=reality&pbk=7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU&sid=187eea0acfb7f778&sni=x5club.ru&fp=qq#🇺🇸  #39
-vless://fba05547-b40c-4cb0-af92-a5414bbca831@ru-kz.x8lab.org:443?mode=auto&path=%2Fapi%2Fv1%2Fdata&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&type=xhttp&sni=tradingview.com&sid=c44bcdb731f12c41&allowInsecure=0&fp=safari#🇰🇿  #59
-vless://9dfb0711-9a1b-47c7-af00-1b8260e79886@sub-edge-11-1g.xrent.cloud:10451?security=reality&encryption=none&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&headerType=&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=5d83969d9d73dcbe&allowInsecure=0&fp=ios#🇳🇱  #70
